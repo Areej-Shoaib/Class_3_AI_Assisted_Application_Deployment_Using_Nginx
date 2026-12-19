@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Areej Shoaib | Portfolio</title>
+
+  <!-- Google Fonts: Poppins for headings, Inter for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Loaded in the head (not deferred) so the saved theme is applied
+       before the page is drawn, which avoids a flash of the wrong theme -->
+  <script src="js/script.js"></script>
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar">
+    <nav class="nav-container">
+      <a href="#home" class="logo">Areej Shoaib</a>
+
+      <!-- Hamburger button, only visible on small screens -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <!-- Dark mode toggle; the icon is swapped by script.js -->
+          <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode">🌙</button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Hi, I'm Areej Shaoib</h1>
+        <p class="hero-subtitle">Aspiring DevOps and Cloud Engineer. I am learning how to build, deploy and automate applications on AWS.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-light">View my projects</a>
+          <a href="#contact" class="btn btn-outline">Contact me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about">
+      <div class="container about">
+        <h2>About me</h2>
+        <p>
+          I'm learning DevOps by doing: setting up servers on AWS EC2, practising Linux
+          administration, building CI/CD pipelines with Jenkins and deploying web apps with Nginx.
+          I enjoy turning manual steps into repeatable, automated ones.
+        </p>
+        <ul class="skills">
+          <li>Linux</li>
+          <li>AWS EC2</li>
+          <li>Jenkins</li>
+          <li>Nginx</li>
+          <li>Git &amp; GitHub</li>
+          <li>Bash</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <h2>Projects</h2>
+
+        <!-- Grid: 3 columns on desktop, 1 column on phones (see style.css) -->
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>Jenkins on AWS EC2</h3>
+            <p>Installed Jenkins on an Ubuntu EC2 instance, opened access through security groups and ran a first freestyle job.</p>
+            <a href="#" class="project-link">View on GitHub</a>
+          </article>
+
+          <article class="project-card">
+            <h3>Linux Fundamentals Lab</h3>
+            <p>Ten hands-on tasks covering the file system, file management, users, groups and permissions.</p>
+            <a href="#" class="project-link">View on GitHub</a>
+          </article>
+
+          <article class="project-card">
+            <h3>Portfolio on Nginx</h3>
+            <p>This website, deployed on an EC2 server with Nginx as the web server.</p>
+            <a href="#" class="project-link">View on GitHub</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section" id="contact">
+      <div class="container contact">
+        <h2>Contact me</h2>
+        <p>Have a question or an opportunity? Send me a message.</p>
+
+        <!-- Form is checked by script.js; there is no backend, so it only shows a confirmation -->
+        <form class="contact-form" id="contactForm" novalidate>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Send message</button>
+
+          <!-- Success or error text appears here -->
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Areej Shoaib. Deployed with Nginx.</p>
+  </footer>
+
+</body>
+</html>
