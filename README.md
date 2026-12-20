@@ -11,13 +11,14 @@ Deployment of an AI-generated portfolio website on an **AWS EC2 Ubuntu server** 
 - **Let's Encrypt + Certbot** – free SSL/TLS certificate
 
 ## Repository Structure
-├── index.html # Portfolio page
+```
+├── index.html                                # Portfolio page
 ├── css/
-│ └── style.css # Styling, responsive layout, dark mode theme
+│   └── style.css                             # Styling, responsive layout, dark mode theme
 ├── js/
-│ └── script.js # Dark mode toggle, mobile menu, form validation
-└── Nginx_Website_Deployment_Task_File.pdf # Full documentation with screenshots
-
+│   └── script.js                             # Dark mode toggle, mobile menu, form validation
+└── Nginx_Website_Deployment_Task_File.pdf    # Full documentation with screenshots
+```
 
 ## Task 1: Website Deployment with Nginx
 - Connected to AWS EC2 instance
